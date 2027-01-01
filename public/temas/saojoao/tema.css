@@ -1,0 +1,14 @@
+/*
+ * Meta Clean Free v1.0.0
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * Licença: GNU General Public License v3.0 ou posterior (https://www.gnu.org/licenses/gpl-3.0.html)
+ */
+/* Cores do tema. Texto e fundo foram conferidos para contraste de 4,5 ou mais. */
+[data-tema=saojoao]{
+ --c-fundo:linear-gradient(90deg,#9a1f0e,#c43d0a 50%,#9a1f0e);--c-letra:#fff8e6;
+ --c-selo:#ffd23f;--c-selo-letra:#6b1a08;
+ --c-base:#2b2f86;--c-cartaz-letra:#fff8e6;--c-veu:#0b1040d9;
+ --c-botao:#ffc21a;--c-botao-letra:#5a1a08;
+ --c-bilhete:linear-gradient(135deg,#fff3cf,#ffd98a);--c-bilhete-letra:#8f1f0c;
+ --c-halo:#ff8a002e
+}

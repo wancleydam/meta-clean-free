@@ -1,0 +1,14 @@
+/*
+ * Meta Clean Free v1.0.0
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * Licença: GNU General Public License v3.0 ou posterior (https://www.gnu.org/licenses/gpl-3.0.html)
+ */
+/* Cores do tema. Texto e fundo foram conferidos para contraste de 4,5 ou mais. */
+[data-tema=carnaval]{
+ --c-fundo:linear-gradient(90deg,#6a0fae,#d3127f 50%,#6a0fae);--c-letra:#fff;
+ --c-selo:#ffd23f;--c-selo-letra:#4a0a6e;
+ --c-base:#5b1690;--c-cartaz-letra:#fff;--c-veu:#2d0560d9;
+ --c-botao:#ffd23f;--c-botao-letra:#4a0a6e;
+ --c-bilhete:linear-gradient(135deg,#fff6d8,#ffe27a);--c-bilhete-letra:#7a0f8f;
+ --c-halo:#ff2e932e
+}

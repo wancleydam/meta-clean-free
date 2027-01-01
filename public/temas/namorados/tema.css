@@ -1,0 +1,14 @@
+/*
+ * Meta Clean Free v1.0.0
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * Licença: GNU General Public License v3.0 ou posterior (https://www.gnu.org/licenses/gpl-3.0.html)
+ */
+/* Cores do tema. Texto e fundo foram conferidos para contraste de 4,5 ou mais. */
+[data-tema=namorados]{
+ --c-fundo:linear-gradient(90deg,#8c0a26,#d3143d 50%,#8c0a26);--c-letra:#fff;
+ --c-selo:#ffe3e8;--c-selo-letra:#8c0a26;
+ --c-base:#7d2c5e;--c-cartaz-letra:#fff;--c-veu:#3a0f49cc;
+ --c-botao:#ffd9de;--c-botao-letra:#8c0a26;
+ --c-bilhete:linear-gradient(135deg,#fff5f6,#ffc9d3);--c-bilhete-letra:#9b0f30;
+ --c-halo:#e5173f2b
+}

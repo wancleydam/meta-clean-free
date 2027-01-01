@@ -1,0 +1,14 @@
+/*
+ * Meta Clean Free v1.0.0
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * Licença: GNU General Public License v3.0 ou posterior (https://www.gnu.org/licenses/gpl-3.0.html)
+ */
+/* Cores do tema. Texto e fundo foram conferidos para contraste de 4,5 ou mais. */
+[data-tema=halloween]{
+ --c-fundo:linear-gradient(90deg,#2a0f45,#5b21a0 50%,#2a0f45);--c-letra:#fff3e2;
+ --c-selo:#ff8c1a;--c-selo-letra:#24093d;
+ --c-base:#1a0b2e;--c-cartaz-letra:#fff3e2;--c-veu:#12061fd9;
+ --c-botao:#ff8c1a;--c-botao-letra:#24093d;
+ --c-bilhete:linear-gradient(135deg,#ffb35c,#f07a10);--c-bilhete-letra:#2a0f45;
+ --c-halo:#f07a1026
+}

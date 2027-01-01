@@ -1,0 +1,14 @@
+/*
+ * Meta Clean Free v1.0.0
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * Licença: GNU General Public License v3.0 ou posterior (https://www.gnu.org/licenses/gpl-3.0.html)
+ */
+/* Cores do tema. Texto e fundo foram conferidos para contraste de 4,5 ou mais. */
+[data-tema=blackfriday]{
+ --c-fundo:linear-gradient(90deg,#0b0b0f,#26262f 50%,#0b0b0f);--c-letra:#fff6dc;
+ --c-selo:#f2b632;--c-selo-letra:#15151b;
+ --c-base:#0b0b0f;--c-cartaz-letra:#fff6dc;--c-veu:#060609cc;
+ --c-botao:#f2b632;--c-botao-letra:#15151b;
+ --c-bilhete:linear-gradient(135deg,#ffe08a,#e0a21c);--c-bilhete-letra:#15151b;
+ --c-halo:#f2b63233
+}
