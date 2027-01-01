@@ -1,0 +1,14 @@
+/*
+ * Meta Clean Free v1.0.0
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * Licença: GNU General Public License v3.0 ou posterior (https://www.gnu.org/licenses/gpl-3.0.html)
+ */
+/* Cores do tema. Texto e fundo foram conferidos para contraste de 4,5 ou mais. */
+[data-tema=aniversario]{
+ --c-fundo:linear-gradient(90deg,#5b21b6,#9333ea 45%,#db2777);--c-letra:#fff;
+ --c-selo:#fde047;--c-selo-letra:#4c1d95;
+ --c-base:#6d28d9;--c-cartaz-letra:#fff;--c-veu:#2e1065cc;
+ --c-botao:#fde047;--c-botao-letra:#4c1d95;
+ --c-bilhete:linear-gradient(135deg,#fff,#fde8ff);--c-bilhete-letra:#6d28d9;
+ --c-halo:#a855f72b
+}
