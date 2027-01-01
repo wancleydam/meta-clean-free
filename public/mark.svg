@@ -1,0 +1,8 @@
+<!-- Meta Clean Free v1.0.0 | SPDX-License-Identifier: GPL-3.0-or-later | Licença: GNU General Public License v3.0 ou posterior (https://www.gnu.org/licenses/gpl-3.0.html) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+<defs><linearGradient id="a" x2=".8" y2="1"><stop stop-color="#078ded"/><stop offset=".7" stop-color="#1553da"/><stop offset="1" stop-color="#0b3499"/></linearGradient><linearGradient id="b"><stop stop-color="#009fad"/><stop offset="1" stop-color="#10c579"/></linearGradient></defs>
+<path fill="url(#a)" d="M9 2h18v6H12v6l11 9 10-8 5 5-15 13-11-9v12l11 5v6L5 39V7q0-5 4-5Z"/>
+<path fill="url(#a)" d="M30 2v8q0 4 4 4h8Z"/>
+<path d="M43 21a10.8 10.8 0 1 0 0 19" stroke="url(#b)" stroke-width="5.8" stroke-linecap="round"/>
+<path fill="#08b986" d="M38 24q.7 5.5 6 6-5.3.6-6 6-.7-5.4-6-6 5.3-.5 6-6Z"/>
+</svg>

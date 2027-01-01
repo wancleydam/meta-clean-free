@@ -1,0 +1,69 @@
+/*
+ * Meta Clean Free v1.0.0
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+/* Enfeites das datas comemorativas. As cores de cada tema ficam em temas/<tema>/tema.css. */
+:root { --curva: cubic-bezier(.2, .8, .2, 1); }
+body { isolation: isolate; }
+
+/* Faixa do alto */
+.campanha { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px 12px; min-height: 50px; padding: 6px 16px; background: var(--c-fundo); color: var(--c-letra); font-size: .94rem; font-weight: 550; text-align: center; }
+.campanha img { object-fit: contain; }
+.campanha button { padding: 6px 10px; border: 1px solid; border-radius: 8px; background: none; color: inherit; font-size: .85rem; }
+.campanha :focus-visible { outline-color: currentColor; }
+
+/* O espaço do varal é reservado desde o começo: a página não pula quando ele chega. */
+main { position: relative; }
+html:has(#campanha-dados[data-varal]) main { padding-top: 58px; }
+@media (max-width: 700px) { html:has(#campanha-dados[data-varal]) main { padding-top: 38px; } }
+
+/* Varal */
+.varal{position:absolute;z-index:3;inset:0 0 auto;height:0;overflow:visible;pointer-events:none}
+.varal svg{position:absolute;inset:0 auto auto 0;overflow:visible}
+.varal-peca{position:absolute;transform-origin:50% 0}
+.varal-peca img{display:block;width:100%;height:auto;margin:0 auto;filter:drop-shadow(0 5px 6px #0b143726)}
+.varal-peca i{display:block;width:1.5px;margin:0 auto;background:var(--fio,#b9a27a)}
+.aranha{position:absolute;transform-origin:50% 0}
+.canto{position:fixed;z-index:4;bottom:0;cursor:pointer;opacity:0;transform:translateY(40px);transition:opacity .6s,transform .8s var(--curva)}
+.canto.dentro{opacity:1;transform:none}
+.canto img{display:block;width:100%;height:auto;filter:drop-shadow(0 10px 14px #0b143726)}
+
+.canto.cede{visibility:hidden!important;pointer-events:none}
+.canto.esquerda{left:10px}.canto.direita{right:14px}
+.campanha-ar{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+.campanha-ar.tras{z-index:-1}
+.campanha-ar.frente{z-index:65}
+
+
+/* Cenário antes do rodapé, só na página inicial */
+.cartaz { position: relative; overflow: hidden; background: var(--c-base); color: var(--c-cartaz-letra); isolation: isolate; }
+.cartaz-fundo { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.cartaz::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, var(--c-veu) 30%, transparent 70%); }
+.cartaz-dentro { display: grid; grid-template-columns: 1fr minmax(0, 420px); align-items: center; gap: 24px 40px; padding-block: 34px; }
+.cartaz h2 { font-size: clamp(1.7rem, 4vw, 2.6rem); }
+.cartaz p { max-width: 30em; margin-top: 10px; }
+.cartaz-dentro > img { width: 100%; height: auto; }
+@media (max-width: 800px) {
+  .cartaz-dentro { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .cartaz-dentro > img { width: min(100%, 320px); }
+  .cartaz::after { background: var(--c-veu); opacity: .7; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.sem-efeitos) .varal-peca { animation: balanca var(--t, 4s) ease-in-out var(--d, 0s) infinite; }
+  html:not(.sem-efeitos) .varal-peca.vento { animation: vento 1.5s ease-out; }
+  html:not(.sem-efeitos) .varal .g0 { animation: onda 3.6s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 0; }
+  html:not(.sem-efeitos) .varal .g1 { animation: onda 4.4s ease-in-out -1.3s infinite; transform-box: fill-box; transform-origin: 50% 0; }
+  html:not(.sem-efeitos) .varal .luz0 { animation: pisca 1.9s ease-in-out infinite; }
+  html:not(.sem-efeitos) .varal .luz1 { animation: pisca 1.9s ease-in-out -.95s infinite; }
+  html:not(.sem-efeitos) .varal .luz2 { animation: pisca 2.7s ease-in-out -.5s infinite; }
+  html:not(.sem-efeitos) .aranha { animation: desce 9s ease-in-out var(--d, 0s) infinite; }
+  html:not(.sem-efeitos) .canto.pulo img { animation: pulo .8s var(--curva); }
+}
+@keyframes balanca{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+@keyframes vento{0%{transform:rotate(0)}18%{transform:rotate(calc(var(--v,1)*24deg))}42%{transform:rotate(calc(var(--v,1)*-15deg))}68%{transform:rotate(calc(var(--v,1)*8deg))}100%{transform:rotate(-5deg)}}
+@keyframes onda{0%,100%{transform:skewX(-5deg)}50%{transform:skewX(6deg) scaleY(.97)}}
+@keyframes pisca{0%,100%{opacity:1}50%{opacity:.28}}
+@keyframes desce{0%,100%{transform:translateY(0)}45%,60%{transform:translateY(74px)}}
+@keyframes pulo{0%{transform:none}30%{transform:translateY(-34px) rotate(-7deg) scale(1.04)}60%{transform:translateY(0) scale(1.06,.94)}100%{transform:none}}
+@media print { .campanha, .varal, .canto, .campanha-ar, .cartaz { display: none !important; } }
