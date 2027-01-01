@@ -1,0 +1,24 @@
+{
+  "name": "metacleanfree",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Remove metadados de fotos, vídeos, PDFs e documentos no navegador, sem enviar o arquivo.",
+  "license": "GPL-3.0-or-later",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "docs": "node scripts/docs.mjs",
+    "package": "node scripts/package.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1"
+  }
+}
